@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill-Based Job & Career Guide</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Skill-Based Job &amp; Career Guide</h1>
+            <p>Upload your resume and get personalized job &amp; career path recommendations</p>
+        </header>
+
+        <div class="upload-section">
+            <div class="upload-box" id="uploadBox">
+                <h3>Click or drag to upload your resume</h3>
+                <p>Supports PDF and DOCX files (max 16MB)</p>
+                <input type="file" id="fileInput" accept=".pdf,.docx">
+            </div>
+
+            <div class="file-info" id="fileInfo">
+                <span id="fileInfoName"></span>
+            </div>
+
+            <button id="analyzeBtn" class="btn" disabled>Analyze Resume</button>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="loading-ring"></div>
+        </div>
+
+        <div class="results" id="results"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

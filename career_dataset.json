@@ -1,0 +1,293 @@
+{
+    "Data Analyst": {
+        "skills": [
+            "excel",
+            "power bi",
+            "python",
+            "sql",
+            "tableau",
+            "data visualization"
+        ]
+    },
+    "Data Scientist": {
+        "skills": [
+            "deep learning",
+            "machine learning",
+            "numpy",
+            "pandas",
+            "python",
+            "sql",
+            "statistics",
+            "tensorflow"
+        ]
+    },
+    "Machine Learning Engineer": {
+        "skills": [
+            "deep learning",
+            "machine learning",
+            "python",
+            "pytorch",
+            "scikit-learn",
+            "tensorflow"
+        ]
+    },
+    "Software Engineer": {
+        "skills": [
+            "algorithms",
+            "data structures",
+            "java",
+            "python",
+            "sql"
+        ]
+    },
+    "Backend Developer": {
+        "skills": [
+            "django",
+            "flask",
+            "node.js",
+            "python",
+            "rest api",
+            "sql"
+        ]
+    },
+    "Frontend Developer": {
+        "skills": [
+            "css",
+            "html",
+            "javascript",
+            "react",
+            "redux"
+        ]
+    },
+    "Full Stack Developer": {
+        "skills": [
+            "css",
+            "html",
+            "javascript",
+            "node.js",
+            "react",
+            "sql"
+        ]
+    },
+    "DevOps Engineer": {
+        "skills": [
+            "aws",
+            "ci/cd",
+            "docker",
+            "jenkins",
+            "kubernetes",
+            "linux"
+        ]
+    },
+    "Cloud Engineer": {
+        "skills": [
+            "aws",
+            "azure",
+            "cloud architecture",
+            "gcp",
+            "terraform"
+        ]
+    },
+    "Cybersecurity Analyst": {
+        "skills": [
+            "cryptography",
+            "ethical hacking",
+            "network security",
+            "python",
+            "security tools"
+        ]
+    },
+    "Business Analyst": {
+        "skills": [
+            "excel",
+            "power bi",
+            "sql",
+            "stakeholder management"
+        ]
+    },
+    "Android Developer": {
+        "skills": [
+            "java",
+            "kotlin",
+            "rest api",
+            "sql",
+            "xml"
+        ]
+    },
+    "iOS Developer": {
+        "skills": [
+            "objective-c",
+            "swift",
+            "swiftui",
+            "xcode"
+        ]
+    },
+    "Data Engineer": {
+        "skills": [
+            "airflow",
+            "aws",
+            "hadoop",
+            "python",
+            "spark",
+            "sql"
+        ]
+    },
+    "QA Engineer": {
+        "skills": [
+            "automation testing",
+            "manual testing",
+            "selenium",
+            "test cases"
+        ]
+    },
+    "Product Manager": {
+        "skills": [
+            "agile",
+            "market research",
+            "product strategy",
+            "stakeholder management"
+        ]
+    },
+    "UI/UX Designer": {
+        "skills": [
+            "figma",
+            "prototyping",
+            "user research",
+            "wireframing"
+        ]
+    },
+    "Blockchain Developer": {
+        "skills": [
+            "cryptography",
+            "ethereum",
+            "solidity",
+            "smart contracts"
+        ]
+    },
+    "NLP Engineer": {
+        "skills": [
+            "deep learning",
+            "nlp",
+            "python",
+            "pytorch",
+            "transformers"
+        ]
+    },
+    "Computer Vision Engineer": {
+        "skills": [
+            "computer vision",
+            "deep learning",
+            "opencv",
+            "python",
+            "pytorch"
+        ]
+    },
+    "AI Engineer": {
+        "skills": [
+            "python",
+            "machine learning",
+            "deep learning",
+            "llm",
+            "prompt engineering",
+            "rest api",
+            "pytorch",
+            "transformers"
+        ]
+    },
+    "Generative AI Developer": {
+        "skills": [
+            "llm",
+            "prompt engineering",
+            "python",
+            "transformers",
+            "deep learning",
+            "rest api",
+            "langchain"
+        ]
+    },
+    "MLOps Engineer": {
+        "skills": [
+            "mlops",
+            "docker",
+            "kubernetes",
+            "python",
+            "ci/cd",
+            "aws",
+            "machine learning",
+            "rest api"
+        ]
+    },
+    "Python Developer": {
+        "skills": [
+            "python",
+            "django",
+            "flask",
+            "rest api",
+            "sql",
+            "docker"
+        ]
+    },
+    "React Developer": {
+        "skills": [
+            "react",
+            "javascript",
+            "css",
+            "html",
+            "redux",
+            "typescript",
+            "rest api"
+        ]
+    },
+    "Java Developer": {
+        "skills": [
+            "java",
+            "spring",
+            "sql",
+            "rest api",
+            "docker",
+            "algorithms"
+        ]
+    },
+    "Site Reliability Engineer": {
+        "skills": [
+            "linux",
+            "docker",
+            "kubernetes",
+            "python",
+            "ci/cd",
+            "aws",
+            "terraform"
+        ]
+    },
+    "Solutions Architect": {
+        "skills": [
+            "aws",
+            "terraform",
+            "docker",
+            "stakeholder management",
+            "python"
+        ]
+    },
+    "Security Engineer": {
+        "skills": [
+            "network security",
+            "ethical hacking",
+            "cryptography",
+            "python",
+            "linux",
+            "security tools",
+            "ci/cd"
+        ]
+    },
+    "Test Automation Engineer": {
+        "skills": [
+            "automation testing",
+            "selenium",
+            "python",
+            "ci/cd",
+            "postman",
+            "git",
+            "test cases"
+        ]
+    }
+}
